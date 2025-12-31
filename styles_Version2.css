@@ -1,0 +1,28 @@
+/* Minimal, clean styling — edit colors and fonts to taste */
+:root{
+  --bg:#ffffff;
+  --card:#f9f9fb;
+  --text:#111827;
+  --muted:#6b7280;
+  --accent:#0b74de;
+  --max-width:900px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);line-height:1.5}
+.container{max-width:var(--max-width);margin:0 auto;padding:1rem}
+.site-header{border-bottom:1px solid #e6e9ef;background:linear-gradient(180deg,#fff,#fbfdff)}
+.site-header .container{display:flex;flex-wrap:wrap;align-items:center;gap:1rem}
+.site-header h1{margin:.5rem 1rem .25rem 0;font-size:1.5rem}
+.role{margin:0;color:var(--muted)}
+.top-nav{margin-left:auto}
+.top-nav a{margin-left:0.8rem;color:var(--accent);text-decoration:none;font-weight:600}
+.card{background:var(--card);padding:1rem;border-radius:8px;margin:1rem 0;box-shadow:0 1px 2px rgba(16,24,40,0.03)}
+h2{margin-top:0}
+.muted{color:var(--muted);margin:0 0 .5rem 0}
+.site-footer{border-top:1px solid #e6e9ef;padding:1rem 0;text-align:center;color:var(--muted);font-size:.95rem;margin-top:2rem}
+a{color:var(--accent)}
+@media (max-width:600px){
+  .site-header .container{flex-direction:column;align-items:flex-start}
+  .top-nav{margin-left:0}
+}
